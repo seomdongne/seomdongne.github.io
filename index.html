@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>섬동네이야기 · 호평동 회·과메기·야식</title>
+  <meta name="description" content="경기도 남양주시 호평동 평내호평역 도보 3분, 겨울 제철 과메기와 활어회·탕·전 안주 전문점 섬동네이야기. 매일 15:00~07:00 영업, 단체석·주차·배달·포장 가능." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "섬동네이야기",
+    "description": "경기도 남양주시 호평동 평내호평역 인근에서 겨울 제철 구룡포 과메기, 활어회, 탕·전 안주를 새벽까지 즐길 수 있는 요리주점·야식 전문점입니다.",
+    "servesCuisine": ["해산물", "활어회", "과메기", "한식 안주"],
+    "telephone": "+82-31-592-1601",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "호평로46번길 14 제뉴빌딩 1층 107·108·109호",
+      "addressLocality": "남양주시",
+      "addressRegion": "경기도",
+      "postalCode": "12150",
+      "addressCountry": "KR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.6547403,
+      "longitude": 127.2447465
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "15:00",
+        "closes": "07:00"
+      }
+    ],
+    "priceRange": "₩5,000 - ₩50,000"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-soft: #f2ece2;
+      --ink: #1b2429;
+      --muted: #616b70;
+      --line: #e4ddd0;
+      --navy: #142833;
+      --amber: #c26c2d;
+      --amber-soft: #fdf0e5;
+      --badge-pop: #b83b2b;
+      --badge-rec: #1f5c4e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111619;
+        --surface: #1a2126;
+        --surface-soft: #222b31;
+        --ink: #f1ede6;
+        --muted: #a6b0b5;
+        --line: #2d383f;
+        --navy: #0e1c24;
+        --amber: #e28d4b;
+        --amber-soft: #2e2118;
+        --badge-pop: #d45848;
+        --badge-rec: #358c78;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      padding-bottom: calc(96px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .hero {
+      background: linear-gradient(155deg, #10232d 0%, #1d3947 65%, #2a4754 100%);
+      color: #f7f4ee;
+      padding: 36px 0 32px;
+      border-bottom: 3px solid var(--amber);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #f4c89a;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(244, 200, 154, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: clamp(30px, 6vw, 44px);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: #d7e1e6;
+      max-width: 660px;
+      margin-bottom: 20px;
+    }
+
+    .hero-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      background: rgba(10, 18, 23, 0.32);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+
+    .hero-meta div strong {
+      display: block;
+      font-size: 11.5px;
+      color: #f4c89a;
+      margin-bottom: 2px;
+    }
+
+    section {
+      padding: 28px 0 6px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .sig-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .sig-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .sig-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .sig-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .sig-body {
+      padding: 14px 16px 16px;
+    }
+
+    .sig-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .sig-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .sig-price {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .sig-note {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+      border-color: var(--navy);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .menu-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .menu-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .menu-item.hidden {
+      display: none;
+    }
+
+    .menu-name-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .menu-name {
+      font-size: 15.5px;
+      font-weight: 700;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #fff;
+    }
+
+    .badge-pop { background: var(--badge-pop); }
+    .badge-rec { background: var(--badge-rec); }
+
+    .menu-desc {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .menu-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .faq-q {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .faq-a {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .info-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .info-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .info-val {
+      font-size: 14.5px;
+    }
+
+    .actions-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 12px;
+      flex: 1 1 160px;
+    }
+
+    .btn-primary {
+      background: var(--amber);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 20;
+    }
+
+    .sticky-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="hero-tag">남양주 호평동 · 평내호평역 도보 3분</span>
+      <h1>섬동네이야기</h1>
+      <p class="hero-desc">
+        경기도 남양주시 호평동에서 겨울 제철 구룡포 과메기와 신선한 활어회, 따뜻한 탕·전 안주를 새벽까지 즐길 수 있는 요리주점입니다.<br />
+        단체모임·축하모임부터 야식·배달·픽업까지 편하게 찾아오세요.
+      </p>
+      <div class="hero-meta">
+        <div>
+          <strong>영업시간</strong>
+          매일 15:00 ~ 07:00
+        </div>
+        <div>
+          <strong>오시는 길</strong>
+          호평로46번길 14 제뉴빌딩 1층
+        </div>
+        <div>
+          <strong>편의 안내</strong>
+          단체석 완비 · 주차 가능
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <div class="section-head">
+        <h2>오늘의 추천 한상</h2>
+        <span class="section-sub">실제 매장 조리 사진</span>
+      </div>
+      <div class="sig-grid">
+        <article class="sig-card">
+          <img src="gwamegi.jpg" alt="섬동네이야기 겨울 제철 과메기 한상" />
+          <div class="sig-body">
+            <div class="sig-top">
+              <span class="sig-title">과메기 한상</span>
+              <span class="sig-price">32,000원</span>
+            </div>
+            <p class="sig-note">배추·쪽파·마늘·청양고추·다시마·김과 함께 정갈하게 차려내는 겨울 대표 웰빙 메뉴</p>
+          </div>
+        </article>
+        <article class="sig-card">
+          <img src="gwangeo.jpg" alt="섬동네이야기 신선한 광어회" />
+          <div class="sig-body">
+            <div class="sig-top">
+              <span class="sig-title">광어 대</span>
+              <span class="sig-price">30,000원</span>
+            </div>
+            <p class="sig-note">도톰하고 쫄깃한 식감으로 모임과 술자리에 빠지지 않는 대표 활어회</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>전체 메뉴 (총 42종)</h2>
+        <span class="section-sub">배달·픽업·매장 동일</span>
+      </div>
+      <div class="tabs" role="tablist" aria-label="메뉴 분류">
+        <button class="tab-btn active" data-cat="all" type="button">전체 (42)</button>
+        <button class="tab-btn" data-cat="raw" type="button">회·해산물 (9)</button>
+        <button class="tab-btn" data-cat="hot" type="button">탕·전·안주 (22)</button>
+        <button class="tab-btn" data-cat="set" type="button">식사·세트 (11)</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- 회·해산물 (9) -->
+        <div class="menu-item" data-cat="raw">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">과메기</span><span class="badge badge-pop">인기</span></div>
+            <p class="menu-desc">배추·쪽파·마늘·청양고추·다시마·김 포함</p>
+          </div>
+          <span class="menu-price">32,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">광어 대</span></div>
+            <p class="menu-desc">신선한 국내산 활어 광어</p>
+          </div>
+          <span class="menu-price">30,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">우럭회</span></div></div>
+          <span class="menu-price">30,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">전복회</span></div></div>
+          <span class="menu-price">25,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">생돌문어숙회</span></div></div>
+          <span class="menu-price">40,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">생참소라숙회</span></div></div>
+          <span class="menu-price">30,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">황제물회</span></div></div>
+          <span class="menu-price">38,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">물회+사리</span></div></div>
+          <span class="menu-price">25,000원</span>
+        </div>
+        <div class="menu-item" data-cat="raw">
+          <div><div class="menu-name-row"><span class="menu-name">멍게</span></div></div>
+          <span class="menu-price">18,000원</span>
+        </div>
+
+        <!-- 탕·전·안주 (22) -->
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">얼큰알탕</span><span class="badge badge-rec">사장님추천</span></div>
+            <p class="menu-desc">알과 고니가 듬뿍 들어간 장모님 손맛</p>
+          </div>
+          <span class="menu-price">20,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">꽁치김치찌개+사리</span><span class="badge badge-rec">사장님추천</span></div>
+            <p class="menu-desc">묵은지 김치와 꽁치로 입맛 살리는 밥도둑</p>
+          </div>
+          <span class="menu-price">21,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">문어조개탕</span><span class="badge badge-rec">사장님추천</span></div>
+            <p class="menu-desc">바지락조개 국물에 돌문어가 들어간 시원한 맛</p>
+          </div>
+          <span class="menu-price">20,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">생우럭매운탕</span><span class="badge badge-rec">사장님추천</span></div>
+          </div>
+          <span class="menu-price">22,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">치즈해물떡볶이</span><span class="badge badge-rec">사장님추천</span></div>
+            <p class="menu-desc">조개+오징어+새우+떡</p>
+          </div>
+          <span class="menu-price">22,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">감자치즈전</span><span class="badge badge-pop">인기</span></div></div>
+          <span class="menu-price">18,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">굴전</span><span class="badge badge-pop">인기</span></div></div>
+          <span class="menu-price">20,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">골뱅이쫄면</span><span class="badge badge-pop">인기</span></div></div>
+          <span class="menu-price">21,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">오돌뼈주먹밥</span></div>
+            <p class="menu-desc">국산 오돌뼈 + 참기름 솔솔 주먹밥</p>
+          </div>
+          <span class="menu-price">20,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">오징어볶음+사리</span></div>
+            <p class="menu-desc">쫄깃한 오징어와 소면사리의 콜라보</p>
+          </div>
+          <span class="menu-price">23,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">멘보샤+샐러드</span></div></div>
+          <span class="menu-price">19,900원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">연어+샐러드</span></div></div>
+          <span class="menu-price">21,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">삼겹바베큐김치찜</span></div>
+            <p class="menu-desc">구운 삼겹과 묵은지, 식사·술안주 겸용</p>
+          </div>
+          <span class="menu-price">23,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">어묵탕</span></div></div>
+          <span class="menu-price">19,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">까닭발+계란찜</span></div>
+            <p class="menu-desc">까닭발+콩나물+계란찜</p>
+          </div>
+          <span class="menu-price">19,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">국물떡볶이</span></div></div>
+          <span class="menu-price">17,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">홍합짬뽕탕</span></div>
+            <p class="menu-desc">푸짐한 홍합과 해물</p>
+          </div>
+          <span class="menu-price">18,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">해물국수전골</span></div></div>
+          <span class="menu-price">22,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">통골뱅이탕</span></div></div>
+          <span class="menu-price">18,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">삼치구이</span></div>
+            <p class="menu-desc">살이 도톰한 삼치구이</p>
+          </div>
+          <span class="menu-price">18,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div><div class="menu-name-row"><span class="menu-name">숯불 간장 돼지불고기</span></div></div>
+          <span class="menu-price">8,000원</span>
+        </div>
+        <div class="menu-item" data-cat="hot">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">닭볶음탕</span></div>
+            <p class="menu-desc">신선한 닭과 감자·당근·양파가 들어간 보양식</p>
+          </div>
+          <span class="menu-price">29,000원</span>
+        </div>
+
+        <!-- 식사·세트 (11) -->
+        <div class="menu-item" data-cat="set">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">세트1</span></div>
+            <p class="menu-desc">광어회 + 전복회 + 알탕</p>
+          </div>
+          <span class="menu-price">50,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">세트2</span></div>
+            <p class="menu-desc">먹태 + 골뱅이 + 광어회</p>
+          </div>
+          <span class="menu-price">50,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">세트3</span></div>
+            <p class="menu-desc">골뱅이 + 회덮밥 + 우동</p>
+          </div>
+          <span class="menu-price">34,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">회덮밥</span></div></div>
+          <span class="menu-price">10,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">누룽지탕</span><span class="badge badge-pop">인기</span></div></div>
+          <span class="menu-price">5,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">우동</span></div></div>
+          <span class="menu-price">7,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">날치알주먹밥</span></div></div>
+          <span class="menu-price">6,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">물냉면</span></div></div>
+          <span class="menu-price">8,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">비빔냉면</span></div></div>
+          <span class="menu-price">8,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div>
+            <div class="menu-name-row"><span class="menu-name">냉면+불고기세트</span></div>
+            <p class="menu-desc">냉면 + 숯불고기</p>
+          </div>
+          <span class="menu-price">18,000원</span>
+        </div>
+        <div class="menu-item" data-cat="set">
+          <div><div class="menu-name-row"><span class="menu-name">우동사리</span></div></div>
+          <span class="menu-price">2,000원</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>자주 묻는 질문</h2>
+        <span class="section-sub">방문·예약 전 참고</span>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">Q. 평내호평역에서 얼마나 걸리나요? 주차도 되나요?</div>
+          <p class="faq-a">경춘선 평내호평역 1번 출구에서 걸어서 약 3분 거리(호평로46번길 14 제뉴빌딩 1층)이며, 건물 주차 이용이 가능합니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 몇 시까지 영업하나요? 늦은 야식도 가능한가요?</div>
+          <p class="faq-a">매일 오후 3시(15:00)부터 다음 날 아침 7시(07:00)까지 영업해서 늦은 회식이나 새벽 야식·포장도 편하게 이용하실 수 있습니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 연말 단체모임이나 회식 자리 예약이 되나요?</div>
+          <p class="faq-a">네, 단체석이 마련되어 있습니다. 인원과 방문 시간을 031-592-1601로 미리 전화 주시면 편하게 자리 준비해 드립니다.</p>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Q. 배달이나 포장(픽업)도 가능한가요?</div>
+          <p class="faq-a">네, 배달의민족 주문은 물론 전화 주문 후 매장 픽업도 가능합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>오시는 길 · 단체 예약</h2>
+      </div>
+      <div class="info-box">
+        <div class="info-row">
+          <span class="info-label">주소</span>
+          <span class="info-val">경기도 남양주시 호평로46번길 14 제뉴빌딩 1층 107·108·109호 (평내호평역 1번 출구 도보 3분)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">전화 문의</span>
+          <span class="info-val">031-592-1601 (단체석 예약 · 포장 문의)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">영업시간</span>
+          <span class="info-val">매일 15:00 ~ 07:00</span>
+        </div>
+        <div class="actions-inline">
+          <a class="btn btn-primary" href="tel:031-592-1601">📞 전화 예약하기</a>
+          <a class="btn btn-secondary" href="https://place.map.kakao.com/10486038" target="_blank" rel="noopener">📍 카카오맵 열기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <a class="btn btn-primary" href="tel:031-592-1601">📞 전화 문의</a>
+      <a class="btn btn-secondary" href="https://place.map.kakao.com/10486038" target="_blank" rel="noopener">📍 위치 보기</a>
+    </div>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.tab-btn');
+    const items = document.querySelectorAll('.menu-item');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.cat;
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        items.forEach((item) => {
+          if (cat === 'all' || item.dataset.cat === cat) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
